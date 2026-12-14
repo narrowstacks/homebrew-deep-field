@@ -3,11 +3,11 @@
 cask "deep-field" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.5.0"
-  sha256 arm:          "daf790edc982f964ab9b16f0b305ca5a32716658a4a8f3ef5f002b90823e3b8a",
-         intel:        "daf790edc982f964ab9b16f0b305ca5a32716658a4a8f3ef5f002b90823e3b8a",
-         arm64_linux:  "3624a05c43a414453e69820f13894995add4899b91970ec1dd7a4a310e785ee3",
-         x86_64_linux: "b65032b96d3cc01a942f91dabc5306e3ccb9aa42ead16aa35cfe2d9f4c8acfd4"
+  version "0.5.1"
+  sha256 arm:          "c0475e85770f99eb8b6b6a5fdc7728bc8dd5ac8e852fac2d4318bbe241328397",
+         intel:        "c0475e85770f99eb8b6b6a5fdc7728bc8dd5ac8e852fac2d4318bbe241328397",
+         arm64_linux:  "aa60dab2667bc3daa3bdcb0434c5cade2800b2abecb5da10de773ec8107fd969",
+         x86_64_linux: "e4ed64edd44c6478b1067f7b3d00b7b8d87f7a79318031981abc0ce73aa2a753"
 
   on_macos do
     # one universal DMG for both architectures
